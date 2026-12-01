@@ -1,5 +1,5 @@
 # IGNORE mp3
 *.mp3
 
-# IGNORE BACKUP
-Projects/Class Art Contest (For Myself)/Images/Stuff.kra
+# IGNORE BACKUPs (EDITED IMAGES)
+*~
