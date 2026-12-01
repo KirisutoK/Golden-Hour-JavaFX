@@ -4,7 +4,7 @@ A sunset over the sea, **built with Java code** using JavaFX. I started by drawi
 
 I made this for a class art contest at Finger Lakes Community College (April 2026).
 
-![JavaFX Art 01 screenshot](screenshot.png)
+![JavaFX Art 01 screenshot](Preview.png)
 
 ---
 
